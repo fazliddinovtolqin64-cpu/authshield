@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: authshield
+    runtime: docker
+    plan: free
+    region: frankfurt
+    healthCheckPath: /health
